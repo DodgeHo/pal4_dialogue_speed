@@ -5,12 +5,14 @@
   "version": "1.0.0",
   "author": "道安澜",
   "description": "One-switch dialogue speedup. Turns on roughly 4x dialogue typing for both Chinese and English text by removing the per-character delay in OIRAMLOOK.dll. Off keeps the original pace. Patches four instruction sites at runtime without modifying any file; validates the original bytes first and skips unsupported builds instead of corrupting them. Toggle in MOD Management - applies immediately during play.",
-  "homepage": "https://gitee.com/asdsay/pal4_inject",
-  "update_url": "https://gitee.com/asdsay/pal4_inject/raw/main/mods/dialogue_speed.feed.json",
+  "homepage": "https://gitee.com/asdsay/pal4-dialogue-speed",
+  "update_url": "https://gitee.com/asdsay/pal4-dialogue-speed/raw/master/feed.json",
   "kind": "native",
   "entry": "bin/dialogue_speed.dll",
   "default_enabled": true,
-  "supports": ["pal4_rw_11"],
+  "supports": [
+    "pal4_rw_11"
+  ],
   "conflicts": [],
   "panel": [
     {
