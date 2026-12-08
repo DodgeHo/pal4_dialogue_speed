@@ -1,0 +1,26 @@
+# build output
+build/
+*.obj
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# packaging
+payload/
+*.p4mod.zip
+
+# keys — never commit
+*.pkey
+signing.key
+*.key
+
+# machine-specific build helper
+.build_local.bat
+
+# editors / OS
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
