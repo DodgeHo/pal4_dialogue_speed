@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "daoanlan.dialogue_speed",
-  "name": "Dialogue Speed",
-  "version": "1.0.0",
+  "name": "对白加速",
+  "version": "1.0.1",
   "author": "道安澜",
-  "description": "One-switch dialogue speedup. Turns on roughly 4x dialogue typing for both Chinese and English text by removing the per-character delay in OIRAMLOOK.dll. Off keeps the original pace. Patches four instruction sites at runtime without modifying any file; validates the original bytes first and skips unsupported builds instead of corrupting them. Toggle in MOD Management - applies immediately during play.",
+  "description": "对白打字加速开关。开启后对白以约 4 倍速输出，多语言可生效；关闭恢复原速。运行时修改 OIRAMLOOK.dll 的四处指令，不改磁盘文件，写前校验原字节、版本不符自动跳过。",
   "homepage": "https://github.com/DodgeHo/pal4_dialogue_speed",
   "update_url": "https://raw.githubusercontent.com/DodgeHo/pal4_dialogue_speed/master/feed.json",
   "kind": "native",
@@ -16,12 +16,12 @@
   "conflicts": [],
   "panel": [
     {
-      "title": "Dialogue Speed",
+      "title": "对白加速",
       "fields": [
         {
           "id": "enabled",
-          "label": "Enable faster dialogue",
-          "help": "Speeds up dialogue typing (about 4x, same as the English translation pack). Turn off to keep the original pace.",
+          "label": "启用对白加速",
+          "help": "开启后对白约 4 倍速。关闭恢复原速。",
           "type": "bool",
           "default": true,
           "live": true
