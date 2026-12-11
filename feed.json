@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "id": "daoanlan.dialogue_speed",
-  "version": "1.0.0",
-  "name": "Dialogue Speed",
+  "version": "1.0.1",
+  "name": "对白加速",
   "author": "道安澜",
-  "description": "One-switch dialogue speedup. Turns on roughly 4x dialogue typing for both Chinese and English text by removing the per-character delay in OIRAMLOOK.dll. Off keeps the original pace. Patches four instruction sites at runtime without modifying any file; validates the original bytes first and skips unsupported builds instead of corrupting them. Toggle in MOD Management - applies immediately during play.",
-  "homepage": "https://github.com/DodgeHo/pal4_dialogue_speed",
+  "description": "对白打字加速开关。开启后对白以约 4 倍速输出，多语言可生效；关闭恢复原速。运行时修改 OIRAMLOOK.dll 的四处指令，不改磁盘文件，写前校验原字节、版本不符自动跳过。",
+  "homepage": "https://gitee.com/asdsay/pal4_dialogue_speed",
   "public_key": "3a2dd8f8bb8fc05978c6e4825b8c0d34dd4d1efa36537b2c0e2063ef1b9f15e712d2fefdc5cb3f30f45bd4a34b59bab5640681e6c9129bb6e5cbccf91e7491bf",
-  "url": "https://github.com/DodgeHo/pal4_dialogue_speed/releases/download/v1.0/dialogue_speed.p4mod.zip",
-  "size": 64143,
-  "sha256": "639b536875f5845ae2fa265639de2e56f35f65f121d59b241235749d44b91b3f",
+  "url": "https://gitee.com/asdsay/pal4_dialogue_speed/releases/download/v1.0.1/dialogue_speed.p4mod.zip",
+  "size": 64070,
+  "sha256": "9154ec6e22e38ade9d052079d3f67b4b15ea3c136941ae8054b252d5d87fd2ff",
   "notes": ""
 }
